@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-01",
+    "source": "Bing",
+    "description": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
+    "pageUrl": "https://www.bing.com",
+    "imageUrl": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-GB9528770369_1920x1080.jpg"
+  },
+  {
+    "date": "2026-12-01",
+    "source": "Guardian",
+    "description": "Gallery trail",
+    "pageUrl": "https://www.theguardian.com/news/series/ten-best-photographs-of-the-day",
+    "imageUrl": "https://i.guim.co.uk/img/media/648e4f6777919349d6dcbdaac5324a966e01f501/0_0_3250_2600/master/3250.png?width=700&dpr=2&s=none&crop=5%3A4"
+  },
+  {
+    "date": "2026-12-01",
+    "source": "National Geographic",
+    "description": "Jordan has been home to a significant community of Chechen immigrants ever since they began fleeing tsarist Russia in the late 1800s. National Geographic Explorer Annie Sakkab captured this image of Chechen women dancing to folk music in the town of Azraq while reporting on the collapse of the region's once lucrative salt industry. These women, Sakkab says, are \"trying to conserve their identity, conserve their heritage, and conserve their past in a really broken land.\" This photo is featured in the \"In Focus\" series in the December 2026 issue of National Geographic.",
+    "pageUrl": "https://www.nationalgeographic.com/photography/photo-of-the-day/",
+    "imageUrl": "https://i.natgeofe.com/n/c9e029ab-9c98-47e3-851a-1a67d3a41c69/EC-114968S-24_25JUNE2025_1_UNCROPPED.jpg"
+  },
+  {
+    "date": "2026-12-01",
+    "source": "Wikimedia",
+    "description": "Königssee, Germany",
+    "pageUrl": "https://commons.wikimedia.org/wiki/Main_Page",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Lago_del_Rey%2C_Alemania%2C_2019-05-17%2C_DD_53-57_PAN.jpg"
+  },
+  {
     "date": "2026-11-30",
     "source": "Bing",
     "description": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)",
