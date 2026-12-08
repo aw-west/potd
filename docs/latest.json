@@ -1,16 +1,30 @@
 [
   {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "source": "Bing",
-    "description": "Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)",
+    "description": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)",
     "pageUrl": "https://www.bing.com",
-    "imageUrl": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-GB4709270627_1920x1080.jpg"
+    "imageUrl": "https://www.bing.com/th?id=OHR.LaplandTree_EN-GB5104604888_1920x1080.jpg"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
+    "source": "Guardian",
+    "description": "Gallery trail template copy. Harbin, China\nIce harvesters prepare to collect the first cube during the traditional ice collecting festival",
+    "pageUrl": "https://www.theguardian.com/news/series/ten-best-photographs-of-the-day",
+    "imageUrl": "https://i.guim.co.uk/img/media/722ff649a334317a5f266032041b360199319456/0_0_3250_2600/master/3250.jpg?width=700&dpr=2&s=none&crop=5%3A4"
+  },
+  {
+    "date": "2026-12-08",
+    "source": "National Geographic",
+    "description": "On a crisp and foggy November morning in Germany's Rossdorf village, photographer Jonas Eickhoff snapped this image of a flock of chickens running towards him. Eickhoff grew up with a stutter, which led him to form a close bond with animals. \"Spending time with them has always made me feel safe and free from any judgment about the way I speak,\" he says. \"This image holds both of these emotional layers: the quiet sense of safety found in non-verbal presence, alongside an underlying feeling of isolation.\"",
+    "pageUrl": "https://www.nationalgeographic.com/photography/photo-of-the-day/",
+    "imageUrl": "https://i.natgeofe.com/n/0102e431-9ef8-46ab-add2-20c0b17ce038/06_Jonas_Eickhoff_Chicken_Germany_2022.jpg"
+  },
+  {
+    "date": "2026-12-08",
     "source": "Wikimedia",
-    "description": "Waterval boven de Panixersee (Lag da Pigniu) boven Andiast (Graubünden, Zwitserland).",
+    "description": "This stained-glass window from a church in Kłodzko depicts the Virgin Mary as the Immaculate Conception. Today is the Feast of the Immaculate Conception in the Latin Rite of the Catholic Church.",
     "pageUrl": "https://commons.wikimedia.org/wiki/Main_Page",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Panixersee_%28Lag_da_Pigniu%29_boven_Andiast._26-09-2025._%28d.j.b.%29_09.jpg"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/2014_K%C5%82odzko%2C_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG"
   }
 ]
