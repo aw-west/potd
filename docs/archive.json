@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-09",
+    "source": "Bing",
+    "description": "Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)",
+    "pageUrl": "https://www.bing.com",
+    "imageUrl": "https://www.bing.com/th?id=OHR.TempleApollo_EN-GB0738233131_1920x1080.jpg"
+  },
+  {
+    "date": "2026-12-09",
+    "source": "Guardian",
+    "description": "Fireworks light up the sky as a figure representing the devil stands in the middle of the street holding a pretend head",
+    "pageUrl": "https://www.theguardian.com/news/series/ten-best-photographs-of-the-day",
+    "imageUrl": "https://i.guim.co.uk/img/media/e2f0780cb9ecd670925ed1f5cb653927a93ce335/0_0_3250_2600/master/3250.png?width=700&dpr=2&s=none&crop=5%3A4"
+  },
+  {
+    "date": "2026-12-09",
+    "source": "National Geographic",
+    "description": "Artist and geographer Trevor Paglen's career documenting American surveillance led him to capture this image of the USA 129, an optical reconnaissance spacecraft, orbiting Earth. The classified U.S. spy satellite was first launched in December 1996 to gather intelligence and spent about 18 years in orbit before ending operations in May 2014.",
+    "pageUrl": "https://www.nationalgeographic.com/photography/photo-of-the-day/",
+    "imageUrl": "https://i.natgeofe.com/n/99fed313-5dd5-492f-ba98-3a96f86eac72/FFC-Paglen-TP_040_HR.jpg"
+  },
+  {
+    "date": "2026-12-09",
+    "source": "Wikimedia",
+    "description": "White-throated kingfisher (Halcyon smyrnensis) in Keoladeo National Park, India",
+    "pageUrl": "https://commons.wikimedia.org/wiki/Main_Page",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/013_White-throated_kingfisher_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg"
+  },
+  {
     "date": "2026-12-08",
     "source": "Bing",
     "description": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)",
