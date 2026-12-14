@@ -1,9 +1,23 @@
 [
   {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "source": "Bing",
-    "description": "Icelandic horses at sunset (© Jude Limage/Getty Images)",
+    "description": "Common redpoll perched in alder during a snowstorm in New York, USA (© Marie Read/Minden Pictures)",
     "pageUrl": "https://www.bing.com",
-    "imageUrl": "https://www.bing.com/th?id=OHR.FourGait_EN-GB6155029168_1920x1080.jpg"
+    "imageUrl": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-GB5914540584_1920x1080.jpg"
+  },
+  {
+    "date": "2026-12-14",
+    "source": "Guardian",
+    "description": "Gallery trail template (8)",
+    "pageUrl": "https://www.theguardian.com/news/series/ten-best-photographs-of-the-day",
+    "imageUrl": "https://i.guim.co.uk/img/media/c7578e247b26f9e8b93ef0a7e2be9196887a2502/0_0_3250_2600/master/3250.png?width=700&dpr=2&s=none&crop=5%3A4"
+  },
+  {
+    "date": "2026-12-14",
+    "source": "Wikimedia",
+    "description": "Corridor inside of castle Hohenwerfen, Werfen, near Salzburg, Austria. The medieval rock castle, situated on a 623 metres (2,044 ft) precipice overlooking the town of Werfen in the Salzach valley. The fortress is a \"sister\" of Hohensalzburg Fortress, both built by the Archbishops of Salzburg in the 11th century.",
+    "pageUrl": "https://commons.wikimedia.org/wiki/Main_Page",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Castillo_de_Hohenwerfen%2C_Werfen%2C_Austria%2C_2019-05-17%2C_DD_119.jpg"
   }
 ]
