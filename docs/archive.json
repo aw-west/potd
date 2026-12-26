@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-26",
+    "source": "Bing",
+    "description": "Peak District National Park, Derbyshire (© Pete Rowbottom/Getty Images)",
+    "pageUrl": "https://www.bing.com",
+    "imageUrl": "https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-GB3903921341_1920x1080.jpg"
+  },
+  {
+    "date": "2026-12-26",
+    "source": "Guardian",
+    "description": "Gallery trail template copy",
+    "pageUrl": "https://www.theguardian.com/news/series/ten-best-photographs-of-the-day",
+    "imageUrl": "https://i.guim.co.uk/img/media/6851278ed9bfdc73499d33e074cb644f6c689925/0_0_3250_2600/master/3250.png?width=700&dpr=2&s=none&crop=5%3A4"
+  },
+  {
+    "date": "2026-12-26",
+    "source": "National Geographic",
+    "description": "Each December, photographer Francesca Forquet's daily walks through her Santa Monica neighborhood take on a festive air. The holiday decorations displayed in front of houses mingle with the lush Southern California vegetation. \"I love wandering around to see what everyone has come up with,\" she tells National Geographic. \"It's like an open-air exhibition of people’s imaginations.\"",
+    "pageUrl": "https://www.nationalgeographic.com/photography/photo-of-the-day/",
+    "imageUrl": "https://i.natgeofe.com/n/eb7a8c00-753c-4b18-a6c6-bbffa4bc7044/DSCF1106.jpg"
+  },
+  {
+    "date": "2026-12-26",
+    "source": "Wikimedia",
+    "description": "The studio of F.X. Zettler created this stained-glass window depicting the Adoration of the Shepherds. It is installed in a Springboro, Ohio church building. Today is Christmas.",
+    "pageUrl": "https://commons.wikimedia.org/wiki/Main_Page",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Saint_Mary_of_the_Assumption_Parish_%28Springboro%2C_Ohio%29_-_stained-glass%2C_Adoration_by_the_Shepherds_detail_2.jpg"
+  },
+  {
     "date": "2026-12-25",
     "source": "Bing",
     "description": "Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)",
