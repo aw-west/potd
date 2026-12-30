@@ -1,23 +1,30 @@
 [
   {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "source": "Bing",
-    "description": "Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)",
+    "description": "Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)",
     "pageUrl": "https://www.bing.com",
-    "imageUrl": "https://www.bing.com/th?id=OHR.BoholHills_EN-GB4248363253_1920x1080.jpg"
+    "imageUrl": "https://www.bing.com/th?id=OHR.CastleCalascio_EN-GB5823508267_1920x1080.jpg"
   },
   {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "source": "Guardian",
-    "description": "Firefighters spray water on a raging blaze engulfing burnt-out vehicles in Beirut",
+    "description": "A woman with a Cuban flag on her cheek stands in a crowd",
     "pageUrl": "https://www.theguardian.com/news/series/ten-best-photographs-of-the-day",
-    "imageUrl": "https://i.guim.co.uk/img/media/8cbb58f4c84b5d448789c40977cca2d2d9254271/0_0_3250_2600/master/3250.png?width=700&dpr=2&s=none&crop=5%3A4"
+    "imageUrl": "https://i.guim.co.uk/img/media/200fa152d5f63bc76bbfb218adf41427ce4c63fe/0_0_3250_2600/master/3250.png?width=700&dpr=2&s=none&crop=5%3A4"
   },
   {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "source": "National Geographic",
-    "description": "Belgium's North Sea coastline is in constant transformation due to cycles of demolitions and redevelopment, as well as efforts to adapt to climate change. On this unusually foggy day in Ostend, photographer Diana Takacsova caught a beachgoer snapping a picture. \"I spent over an hour in the area, observing and documenting these fleeting scenes as the coastline seemed to dissolve and re-emerge around me,\" she says.",
+    "description": "Photographer Giovanni Benvenuto spent five years documenting life across the coast of Sicily for his photo book, Sulu U Mari U Sapi (Only the Sea Knows). Just before it was printed, his dad passed away, and he decided to return to Sicily once more in search of something that was missing from the project. Benvenuto felt his dad's presence along those waters, and then came across a young boy playing the clarinet at the harbor. \"In him, I saw my own childhood reflected,\" he tells National Geographic. \"When I was a boy, that sea was the realm of my imagination.\"",
     "pageUrl": "https://www.nationalgeographic.com/photography/photo-of-the-day/",
-    "imageUrl": "https://i.natgeofe.com/n/e74fbb84-dc3a-4cf7-8375-09b863e195bf/DT-TW-1.jpg"
+    "imageUrl": "https://i.natgeofe.com/n/4548493c-e218-43ae-b2e7-e515d8a9a84a/The_clarinet_of_the_sea.jpg"
+  },
+  {
+    "date": "2026-12-30",
+    "source": "Wikimedia",
+    "description": "Flower and leaves of Pallenis maritima",
+    "pageUrl": "https://commons.wikimedia.org/wiki/Main_Page",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Palenis_December_2021-1.jpg"
   }
 ]
