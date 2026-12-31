@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-31",
+    "source": "Bing",
+    "description": "Big Ben at midnight on New Year's Eve, London (© oversnap/Getty Images)",
+    "pageUrl": "https://www.bing.com",
+    "imageUrl": "https://www.bing.com/th?id=OHR.LondonNYE_EN-GB4428693194_1920x1080.jpg"
+  },
+  {
+    "date": "2026-12-31",
+    "source": "Guardian",
+    "description": "A large group of women in traditional costume dance in a street",
+    "pageUrl": "https://www.theguardian.com/news/series/ten-best-photographs-of-the-day",
+    "imageUrl": "https://i.guim.co.uk/img/media/326d9be438be96a4d4e9bbb7ebe86b6a6ef9a956/0_0_3250_2600/master/3250.png?width=700&dpr=2&s=none&crop=5%3A4"
+  },
+  {
+    "date": "2026-12-31",
+    "source": "National Geographic",
+    "description": "Photographer Himanshu Kasale snapped this photo on one of his solo expeditions in the Kutch region of Gujrat, India—one of the country's darkest regions with the least amount of light pollution. But for him, astrophotography is about more than just capturing celestial objects. \"It's a way of exploring, connecting with nature, and appreciating our place in the universe,\" Kasale says.",
+    "pageUrl": "https://www.nationalgeographic.com/photography/photo-of-the-day/",
+    "imageUrl": "https://i.natgeofe.com/n/e191f1d1-afd0-4136-ad1b-a1c7ee3ea933/Kutch_Landscape.jpg"
+  },
+  {
     "date": "2026-12-30",
     "source": "Bing",
     "description": "Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)",
