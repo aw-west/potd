@@ -1,5 +1,33 @@
 [
   {
+    "date": "2027-01-01",
+    "source": "Bing",
+    "description": "Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)",
+    "pageUrl": "https://www.bing.com",
+    "imageUrl": "https://www.bing.com/th?id=OHR.TreeLions_EN-GB1743366444_1920x1080.jpg"
+  },
+  {
+    "date": "2027-01-01",
+    "source": "Guardian",
+    "description": "Fireworks explode over Sydney Harbour Bridge and Opera House during New Year celebrations",
+    "pageUrl": "https://www.theguardian.com/news/series/ten-best-photographs-of-the-day",
+    "imageUrl": "https://i.guim.co.uk/img/media/6e5a49b4e160e1d00ca188acb1c17ae494896b27/0_0_3250_2600/master/3250.png?width=700&dpr=2&s=none&crop=5%3A4"
+  },
+  {
+    "date": "2027-01-01",
+    "source": "National Geographic",
+    "description": "Each year in Bangkok, the Vijit Chao Phraya Festival transforms the banks of the Chao Phraya River with elaborate light and sound displays. The month-long celebration of Thai culture draws hundreds of thousands of visitors to the waterfront. On this particular night in November 2022, photographer Sitti Maiku captured a firework show illuminating the Santa Cruz Church in the city's Kudi Chin neighborhood.",
+    "pageUrl": "https://www.nationalgeographic.com/photography/photo-of-the-day/",
+    "imageUrl": "https://i.natgeofe.com/n/25d99856-d563-43f5-b4d6-d913c72f411a/10.JPG"
+  },
+  {
+    "date": "2027-01-01",
+    "source": "Wikimedia",
+    "description": "Surf and foam in a stormy sea at Porto Covo, Portugal",
+    "pageUrl": "https://commons.wikimedia.org/wiki/Main_Page",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Porto_Covo_January_2014-10a.jpg"
+  },
+  {
     "date": "2026-12-31",
     "source": "Bing",
     "description": "Big Ben at midnight on New Year's Eve, London (© oversnap/Getty Images)",
