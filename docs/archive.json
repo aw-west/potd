@@ -1,5 +1,26 @@
 [
   {
+    "date": "2027-01-02",
+    "source": "Bing",
+    "description": "Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, Haute Savoie, France (© Roberto Moiola/Getty Images)",
+    "pageUrl": "https://www.bing.com",
+    "imageUrl": "https://www.bing.com/th?id=OHR.BlancMassif_EN-GB4682231817_1920x1080.jpg"
+  },
+  {
+    "date": "2027-01-02",
+    "source": "Guardian",
+    "description": "Children climb on a concrete slab painted \"2027\" amid Gaza City rubble",
+    "pageUrl": "https://www.theguardian.com/news/series/ten-best-photographs-of-the-day",
+    "imageUrl": "https://i.guim.co.uk/img/media/dc72cd6598ef48f47ba4a9128d265f0067fd9f52/441_0_5600_4480/master/5600.jpg?width=460&dpr=2&s=none&crop=5%3A4"
+  },
+  {
+    "date": "2027-01-02",
+    "source": "National Geographic",
+    "description": "In a Geneva lab, Swiss chemist Hélène Lambert created this baroque-style image by combining a vitamin B-50 complex with water and ethanol and placing it on a glass slide. After the mixture had slowly evaporated, she used a polarized microscope to reveal how the crystallized remains resembled a work of art: “something incredibly ornamental,” Lambert says, “like a royal landscape.”",
+    "pageUrl": "https://www.nationalgeographic.com/photography/photo-of-the-day/",
+    "imageUrl": "https://i.natgeofe.com/n/8af8e58d-4e20-4a9e-8b28-698bcb1546dc/STOCK_MD0127_IF_HeleneLambert_Switzerland.jpg"
+  },
+  {
     "date": "2027-01-01",
     "source": "Bing",
     "description": "Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)",
